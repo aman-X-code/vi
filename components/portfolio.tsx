@@ -4,7 +4,6 @@ import { PortfolioMotion } from '@/components/portfolio-motion'
 import HeroIdCard from '@/components/hero-id-card'
 import HoverImageReveal from '@/components/hover-image-reveal'
 import GooeyPreloader from '@/components/gooey-preloader'
-import { TextScrollAnimation } from '@/components/text-scroll-animation'
 import { AboutLetter } from '@/components/about-letter'
 
 const projects = [
@@ -132,5 +131,5 @@ function ContactFooter() {
 }
 
 export function Portfolio() {
-  return <><GooeyPreloader className="gp_portfolio-loader" minDuration={1.8} goo={14} blobs={5} revealDuration={0.9} /><main className="portfolio-shell"><PortfolioMotion /><SiteHeader /><Hero /><WorkSection /><TextScrollAnimation /><AboutSection /><PracticeSection /><ContactFooter /></main></>
+  return <><GooeyPreloader className="gp_portfolio-loader" minDuration={1.8} goo={14} blobs={5} revealDuration={0.9} /><main className="portfolio-shell"><PortfolioMotion /><SiteHeader /><Hero /><WorkSection /><AboutSection /><PracticeSection /><ContactFooter /></main></>
 }
