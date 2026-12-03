@@ -115,7 +115,6 @@ function PracticeSection() {
         <div className="practice-title"><h2 id="practice-title">A curious<br /><em>kind of practice.</em></h2><p>Mixing instinct with intention to make work that feels considered, human, and a little unexpected.</p></div>
         <div className="skills-list" aria-label="Design disciplines">{skills.map((skill, index) => <div className="skill-row" key={skill}><span className="skill-index">0{index + 1}</span><span>{skill}</span><ArrowUpRight aria-hidden="true" /></div>)}</div>
       </div>
-      <div className="experience-strip"><div><span className="eyebrow">A recent chapter</span><h3>Fruit Bowl Digital</h3></div><p>Graphic Design Intern <span>·</span> 2025<br />Building engaging visual stories with a lovely team.</p><span className="experience-mark">✳</span></div>
     </section>
   )
 }
