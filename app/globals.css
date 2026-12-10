@@ -205,7 +205,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .portrait-wrap:hover .portrait-note { transform: rotate(0deg) translateY(-5px); }
 .portrait-note { background: var(--paper); bottom: 14px; color: var(--ink); font-family: var(--serif); font-size: 13px; font-style: italic; padding: 10px 13px; position: absolute; right: -22px; transform: rotate(-3deg); }
 .portrait-note span { color: #af755c; margin-left: 9px; }
-.about-copy h2 { color: var(--ink); font-family: var(--serif); font-size: clamp(68px, 9vw, 128px); font-weight: 400; letter-spacing: -.07em; line-height: .77; margin: 0 0 38px; }
+.about-copy h2 { color: var(--ink); font-family: var(--serif); font-size: clamp(60px, 8vw, 112px); font-weight: 400; letter-spacing: -.07em; line-height: .77; margin: 0 0 38px; }
 .about-copy h2 em { color: #9e6f57; font-weight: 400; }
 .about-lede { color: var(--navy); font-family: var(--serif); font-size: clamp(22px, 2.5vw, 34px); letter-spacing: -.02em; line-height: 1.15; margin: 0 0 22px; max-width: 430px; }
 .about-body { color: #655b52; font-size: 13px; line-height: 1.9; margin: 0 0 14px; max-width: 500px; }
@@ -320,7 +320,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .about-location { font-size: 9px; }
   .about-grid { grid-template-columns: 1fr; gap: 58px; margin-top: 55px; }
   .portrait-wrap { aspect-ratio: .93; margin: 0 auto; max-width: 400px; width: 85%; }
-  .about-copy h2 { font-size: clamp(78px, 19vw, 120px); }
+  .about-copy h2 { font-size: clamp(68px, 17vw, 106px); }
   .practice-grid { grid-template-columns: 1fr; gap: 45px; margin: 55px 0 60px; }
   .practice-title h2 { font-size: clamp(58px, 13vw, 90px); }
   .experience-strip { gap: 17px; grid-template-columns: 1fr auto; padding: 23px 18px; }

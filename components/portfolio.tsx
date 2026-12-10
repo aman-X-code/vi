@@ -107,7 +107,7 @@ function AboutSection() {
 }
 
 function PracticeSection() {
-  const skills = ['Branding', 'Packaging', 'Publication design', 'Typography', 'UI / UX', 'Photography']
+  const skills = ['Branding', 'Creative direction', 'Publication', 'Packaging & print', 'UI / UX']
   return (
     <section className="practice-section section-pad" aria-labelledby="practice-title">
       <SectionLabel number="03">What I bring to the table</SectionLabel>
